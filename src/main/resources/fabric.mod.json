@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "vaultclient",
+	"version": "${version}",
+	"name": "Vault Client",
+	"description": "Bridge HUD, smaller chat, double click, auto clutch and Vault Midnight cosmetics. Client-side only.",
+	"authors": [
+		"Dev"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.vault.client.VaultClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "vaultclient.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
